@@ -11,9 +11,11 @@ Cybersecurity Student &bull; Gamer
 
 ## Projects
 
-- **[NData:](https://github.com/Abdulaziz-hu/NData)** A free and open-source repository of technical specifications. No clutter. Just data. Accessible via a web interface.
-- **[Inkdown:](https://ink.abdulazizhu.com/)** A free, fast, clean Markdown editor with real-time preview for distraction-free writing.
-- **[Reportix (Archived):](https://github.com/Abdulaziz-hu/Reportix)** An effortless way to generate a clean, detailed PDF report of your computer's hardware and system specifications.
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **NData** | A free and open-source repository of technical specifications. No clutter. Just data. Accessible via a web interface. | <a href="https://ndata.abdulazizhu.com/">Website</a> (<a href="https://github.com/Abdulaziz-hu/NData">GitHub</a>) |
+| **Inkdown** | A free, fast, clean Markdown editor with real-time preview for distraction-free writing. | <a href="https://ink.abdulazizhu.com/">Website</a> |
+| **Reportix (Archived)** | An effortless way to generate a clean, detailed PDF report of your computer's hardware and system specifications. | <a href="https://reportix.abdulazizhu.com/">Website</a> (<a href="https://github.com/Abdulaziz-hu/Reportix">GitHub</a>) |
 
 ## Skills
 
